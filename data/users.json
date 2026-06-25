@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "email": "johndoe@example.com",
+    "username": "johnd",
+    "password": "m38rmF$",
+    "name": {
+      "firstname": "John",
+      "lastname": "Doe"
+    },
+    "address": {
+      "city": "Lima",
+      "street": "Main Street",
+      "number": 123,
+      "zipcode": "15001",
+      "geolocation": {
+        "lat": "-12.0464",
+        "long": "-77.0428"
+      }
+    },
+    "phone": "999999999"
+  }
+]
