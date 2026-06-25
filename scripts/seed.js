@@ -20,9 +20,8 @@ async function seed() {
     }
 
     await mongoose.connect(process.env.DATABASE_URL, {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
-    });
+  serverSelectionTimeoutMS: 10000,
+});
 
     console.log('Connected to MongoDB');
 

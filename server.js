@@ -41,10 +41,11 @@ app.use('/users', userRoute);
 app.use('/auth', authRoute);
 
 //mongoose
-mongoose.set('useFindAndModify', false);
-mongoose.set('useUnifiedTopology', true);
+mongoose.set('strictQuery', false);
 mongoose
-	.connect(process.env.DATABASE_URL, { useNewUrlParser: true })
+  .connect(process.env.DATABASE_URL, {
+    serverSelectionTimeoutMS: 10000,
+  })
 	.then(() => {
 		app.listen(port, () => {
 			console.log('connect');
